@@ -5,9 +5,9 @@
 <p align="center"><b>Your AI team, on your computer.</b><br>An open-source desktop app for a team of AI agents that work together, use your apps, and ask before they act.</p>
 
 <p align="center">
-  <a href="https://sayeemkabir.github.io/frogbot/"><b>Website and downloads</b></a> ·
-  <a href="https://sayeemkabir.github.io/frogbot/#videos">Videos</a> ·
-  <a href="https://github.com/sayeemkabir/frog-bot/issues">Report an issue</a>
+  <a href="https://lowbattery-dev.github.io/frogbot/"><b>Website and downloads</b></a> ·
+  <a href="https://lowbattery-dev.github.io/frogbot/#videos">Videos</a> ·
+  <a href="https://github.com/lowbattery-dev/frog-bot/issues">Report an issue</a>
 </p>
 
 <p align="center">
@@ -31,13 +31,13 @@ Frog Bot is a desktop chat app (Windows, macOS, Linux). Inside it you have **age
 
 ## Getting started (no coding needed)
 
-**Download page: https://sayeemkabir.github.io/frogbot/** (picks the right download for your computer).
+**Download page: https://lowbattery-dev.github.io/frogbot/** (picks the right download for your computer).
 
 | Computer | Install |
 |---|---|
 | Windows 10/11 | Download and open **FrogBot-Setup-Windows.exe**. If Windows warns you, click **More info → Run anyway**. |
-| Mac | In Terminal: `curl -fsSL https://sayeemkabir.github.io/frogbot/install-mac.sh \| bash` |
-| Linux (64-bit) | In a terminal: `curl -fsSL https://sayeemkabir.github.io/frogbot/install-linux.sh \| bash` |
+| Mac | In Terminal: `curl -fsSL https://lowbattery-dev.github.io/frogbot/install-mac.sh \| bash` |
+| Linux (64-bit) | In a terminal: `curl -fsSL https://lowbattery-dev.github.io/frogbot/install-linux.sh \| bash` |
 
 Then:
 1. Create your account (email and password), then paste an API key: **Claude** (console.anthropic.com, best) or **OpenAI** (platform.openai.com).
@@ -66,7 +66,7 @@ Everything Frog Bot keeps lives in one folder: `~/FrogsWorld` (`agents/`, `share
 Requirements: Node.js 22+, Git.
 
 ```bash
-git clone https://github.com/sayeemkabir/frog-bot.git
+git clone https://github.com/lowbattery-dev/frog-bot.git
 cd frog-bot
 npm install
 cp .env.example .env      # put ANTHROPIC_API_KEY or OPENAI_API_KEY in .env (or paste it in the app)
@@ -85,7 +85,7 @@ npm run dev               # hot-reloading UI, main process rebuilt on save
 | `npm run build && node scripts/video/make-setup-videos.mjs <folder>` | Re-make the website videos: films the real app (sign-up, key, chat, teamwork) and narrates it (Windows voice + ffmpeg, no AI) |
 | `npm run server` | Headless server mode (see below) |
 
-Installers are published at **github.com/sayeemkabir/frogbot/releases**, and the website lives in that same public repo. `.github/workflows/build.yml` builds on all three systems with GitHub Actions once it is re-enabled.
+Installers are published at **github.com/lowbattery-dev/frogbot/releases**, and the website lives in that same public repo. `.github/workflows/build.yml` builds on all three systems with GitHub Actions once it is re-enabled.
 
 ### How it's built
 

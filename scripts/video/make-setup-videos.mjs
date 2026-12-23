@@ -14,7 +14,7 @@ import { root } from '../tasks.mjs';
 
 const outDir = path.resolve(process.argv[2] || path.join(root, 'tutorial'));
 const screens = path.join(root, 'tutorial', 'screens');
-const SITE = 'sayeemkabir.github.io/frogbot';
+const SITE = 'lowbattery-dev.github.io/frogbot';
 const logo = pathToFileURL(path.join(root, 'build', 'icon.png')).href;
 const shot = (name) => pathToFileURL(path.join(screens, name)).href;
 
